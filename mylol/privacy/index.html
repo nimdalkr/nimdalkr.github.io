@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myLoL 개인정보처리방침</title>
+  <meta name="description" content="myLoL 개인정보처리방침">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --panel: #fffaf0;
+      --line: #d7c8a8;
+      --text: #1f1a14;
+      --muted: #675c4b;
+      --accent: #8a5f2b;
+      --accent-soft: #efe3cb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(138, 95, 43, 0.12), transparent 34%),
+        linear-gradient(180deg, #f7f3eb 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    .hero {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255, 250, 240, 0.96), rgba(250, 243, 228, 0.96));
+      box-shadow: 0 18px 50px rgba(66, 46, 20, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(32px, 5vw, 44px);
+      line-height: 1.15;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .meta {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section {
+      margin-top: 22px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 250, 240, 0.92);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .foot {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(138, 95, 43, 0.08);
+      font-family: Consolas, monospace;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">myLoL Privacy Policy</span>
+      <h1>myLoL 개인정보처리방침</h1>
+      <p class="lead">
+        myLoL은 오프라인 중심 모바일 게임이며, 현재 배포 기준으로 개인정보를 수집하거나
+        개발자 서버로 전송하지 않는 방향으로 운영됩니다.
+      </p>
+      <p class="meta">시행일: 2026년 3월 24일</p>
+    </section>
+
+    <section class="section">
+      <h2>1. 수집하는 정보</h2>
+      <p>
+        현재 버전의 myLoL은 회원가입, 로그인, 개발자 서버 업로드 기능을 제공하지 않으며,
+        이용자의 개인정보를 별도로 수집하지 않습니다.
+      </p>
+      <ul>
+        <li>이름, 이메일, 전화번호, 주소 등 개인정보를 입력받지 않습니다.</li>
+        <li>광고 식별자, 위치 정보, 연락처, 사진, 마이크, 카메라 정보도 수집하지 않습니다.</li>
+        <li>세이브 파일명처럼 이용자가 앱 내부에 직접 입력한 텍스트는 기기 내부 저장소에만 저장됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>2. 기기 내부에 저장되는 정보</h2>
+      <p>앱은 아래 데이터를 이용자의 기기 내부 저장소에 저장할 수 있습니다.</p>
+      <ul>
+        <li>게임 진행 데이터 및 세이브 파일</li>
+        <li>설정 정보(예: 사운드 설정, 게임 설정)</li>
+        <li>경기 기록 및 로컬 로그</li>
+      </ul>
+      <p>
+        위 데이터는 Godot 엔진의 로컬 저장 경로인 <code>user://</code> 영역에 저장되며,
+        외부 서버로 자동 전송되지 않습니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>3. 권한 및 네트워크 사용</h2>
+      <p>
+        현재 Android 배포 설정 기준으로 myLoL은 별도의 사용자 민감 권한을 요청하지 않도록 구성되어 있습니다.
+      </p>
+      <ul>
+        <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> 등 네트워크 권한을 기본 사용하지 않습니다.</li>
+        <li><code>CAMERA</code>, <code>RECORD_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code> 등 민감 권한을 요청하지 않습니다.</li>
+        <li>앱은 기본적으로 인터넷 연결 없이도 플레이할 수 있도록 설계되어 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>4. 제3자 서비스 제공자</h2>
+      <p>현재 버전의 myLoL은 아래와 같은 제3자 SDK를 기본적으로 사용하지 않는 것을 원칙으로 합니다.</p>
+      <ul>
+        <li>광고 SDK</li>
+        <li>분석 SDK</li>
+        <li>크래시 리포팅 SDK</li>
+        <li>소셜 로그인 또는 클라우드 저장 SDK</li>
+        <li>인앱 결제 SDK</li>
+      </ul>
+      <p>
+        향후 업데이트에서 온라인 기능, 광고, 분석, 클라우드 저장, 결제 기능이 추가되는 경우
+        본 방침을 함께 갱신하고 Google Play 페이지에도 반영합니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>5. 개인정보의 제3자 제공 및 국외 이전</h2>
+      <p>
+        현재 버전의 myLoL은 개인정보를 수집하지 않으므로, 개인정보를 제3자에게 제공하거나
+        국외 서버로 이전하지 않습니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>6. 보관 및 삭제</h2>
+      <p>기기 내부에 저장된 게임 데이터는 이용자가 직접 관리할 수 있습니다.</p>
+      <ul>
+        <li>앱 내 저장/불러오기 기능을 통해 세이브 파일을 생성 또는 삭제할 수 있습니다.</li>
+        <li>기기 설정에서 앱 데이터를 삭제하거나 앱을 제거하면 로컬 저장 데이터도 함께 삭제될 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>7. 아동의 개인정보</h2>
+      <p>
+        현재 버전의 myLoL은 아동의 개인정보를 별도로 수집하지 않습니다.
+        다만 앱 이용 연령 및 스토어 등급은 각 플랫폼 정책과 배포 설정을 따릅니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>8. 개인정보처리방침의 변경</h2>
+      <p>
+        본 방침은 앱 기능 추가, 법령 변경, 스토어 정책 변경 등에 따라 수정될 수 있습니다.
+        중요한 변경이 있는 경우 앱 업데이트 노트 또는 스토어 페이지를 통해 안내합니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>9. 문의처</h2>
+      <p>
+        개인정보처리방침 또는 앱 데이터 처리와 관련한 문의는 Google Play 스토어의
+        <strong>myLoL 개발자 연락처</strong>를 통해 접수하실 수 있습니다.
+      </p>
+      <p class="foot">
+        운영상 별도 연락처 페이지나 공식 웹사이트가 마련되는 경우, 본 문서의 문의처도 함께 갱신됩니다.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
